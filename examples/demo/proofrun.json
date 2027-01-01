@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "checks": [
+    {
+      "id": "add",
+      "title": "Actual CLI adds two values",
+      "type": "command",
+      "argv": ["@python", "calculator.py", "2", "3"],
+      "contains": "5"
+    },
+    {
+      "id": "invalid",
+      "title": "Actual CLI rejects invalid input",
+      "type": "command",
+      "argv": ["@python", "calculator.py", "invalid", "3"],
+      "expect_exit": 2
+    },
+    {
+      "id": "source",
+      "title": "Entry point exists",
+      "type": "file",
+      "path": "calculator.py",
+      "min_bytes": 100
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+"""Tiny CLI fixture for demonstrating checks, not a production app."""
+import argparse
+p=argparse.ArgumentParser()
+p.add_argument("a",type=int)
+p.add_argument("b",type=int)
+args=p.parse_args()
+print(args.a+args.b)
