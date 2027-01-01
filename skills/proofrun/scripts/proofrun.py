@@ -19,7 +19,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 MAX_CONFIG = 256 * 1024
 MAX_TEXT = 1024 * 1024
 MAX_HTTP = 256 * 1024

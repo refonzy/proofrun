@@ -93,6 +93,6 @@ Every run writes independent JSON and Markdown reports to `.proofrun/<run-id>/`.
 python3 -m unittest discover -s tests -v
 ```
 
-Core tests exercise real process execution, expected failure, timeout, output markers, bounded local HTTP, path validation, scan hints, report generation and non-overwriting installation. CI is configured for macOS, Windows and Linux with Python 3.9 and 3.12; check the Actions tab for actual run results.
+Core tests exercise real process execution, expected failure, timeout, output markers, bounded local HTTP, path validation, scan hints, report generation and non-overwriting installation. CI covers macOS, Windows and Linux with Python 3.9 and 3.12. The older Python release uses Ubuntu 22.04 because Ubuntu 26.04 has no Python 3.9 runner build. Tests run on main and pull requests; check the Actions tab for actual results.
 
 MIT licensed. Initial development used AI coding assistance. Bug reports and small, reproducible improvements are welcome.
